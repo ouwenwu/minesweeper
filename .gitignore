@@ -1,0 +1,23 @@
+node_modules/
+
+# Build caches and generated native artifacts
+.vite/
+.cache/
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+ios/App/build/
+ios/App/DerivedData/
+
+# Local platform/tooling
+.android-sdk/
+
+# Packaged binaries
+*.apk
+*.ipa
+*.xcarchive
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

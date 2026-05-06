@@ -1,0 +1,5 @@
+{
+  "appId": "com.local.minesweeper",
+  "appName": "扫雷",
+  "webDir": "dist"
+}

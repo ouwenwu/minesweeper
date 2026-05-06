@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f6fb" />
+    <meta name="description" content="可离线游玩的扫雷小游戏" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="扫雷" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>扫雷</title>
+    <script type="module" crossorigin src="./assets/index-DlXyiXFF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bsqp24hP.css">
+  </head>
+  <body>
+    <main id="app" class="game-shell">
+      <section class="topbar" aria-label="游戏控制">
+        <button id="menuButton" class="menu-button" type="button" aria-expanded="false" aria-controls="menuPanel">
+          菜单
+        </button>
+        <div class="metric timer-metric" aria-label="用时">
+          <span class="metric-icon clock-icon" aria-hidden="true"></span>
+          <strong id="timer">000</strong>
+        </div>
+        <div class="metric mine-metric" aria-label="剩余雷数">
+          <span class="metric-icon mine-icon" aria-hidden="true">✹</span>
+          <strong id="mineCounter">99</strong>
+        </div>
+
+        <div id="menuPanel" class="menu-panel" hidden>
+          <label class="field">
+            <span>难度</span>
+            <select id="difficultySelect" aria-label="选择难度">
+              <option value="easy">初级 9x9</option>
+              <option value="medium">中级 16x16</option>
+              <option value="hard" selected>高级 16x30</option>
+            </select>
+          </label>
+          <button id="restartButton" class="panel-button" type="button">重新开始</button>
+        </div>
+      </section>
+
+      <p id="statusText" class="status-line">第一步一定安全</p>
+
+      <section id="boardWrap" class="board-wrap" aria-label="扫雷棋盘区域">
+        <div id="board" class="board" role="grid" aria-label="扫雷棋盘"></div>
+      </section>
+
+      <section class="bottom-actions" aria-label="操作模式">
+        <button id="revealMode" class="action-button active" type="button">翻开</button>
+        <button id="flagMode" class="action-button" type="button">插旗</button>
+        <button id="zoomButton" class="action-button" type="button">缩放</button>
+      </section>
+    </main>
+
+  </body>
+</html>
